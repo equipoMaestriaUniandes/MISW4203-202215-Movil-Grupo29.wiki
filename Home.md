@@ -10,7 +10,7 @@
 |María Fernanda García M. |mf.garciam1@uniandes.edu.co |
 
 ### Hora reunion
-Lunes 9 pm - 10 pm?
+Lunes 10 pm - 11 pm
 
 
 ### Acuerdos
