@@ -1,8 +1,8 @@
 ### Inception
 * [Backlog](https://github.com/orgs/equipoMaestriaUniandes/projects/2/views/2)
-* [Diseño UX/UI]()
+* [Diseño UX/UI](https://www.figma.com/proto/uXWuv6tKtTbVPQ2Ao3sd3D/AppVinilos?node-id=1%3A2&scaling=scale-down&page-id=0%3A1&starting-point-node-id=1%3A2)
+* [Reunion semana 1](https://uniandes-my.sharepoint.com/:w:/g/personal/dc_perezc1_uniandes_edu_co/ES1rI_gY-qBDoX-ZPvS0oeMBMeb1KNH4IPdS0WSRcipsqA?e=q2ZDXY)
 * [Retrospectiva]()
-* [Reunion semana 1]()
 -----------
 ### Sprint 1 
 -----------
