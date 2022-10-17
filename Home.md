@@ -28,8 +28,6 @@ Lunes 10 pm - 11 pm
 ### Metodologia
 Se realizará reunión los días Lunes luego de la sesión de preguntas para distribución y revisión de actividades, realizará reunión día jueves para revisión de avances y consolidación de pendientes y se finalizará entrega para el día sábado evitando percances de última hora. Las reuniones se realizarán por medio de Slack y se contactará al equipo con más inmediates por la aplicación de WhatsApp. 
 
-### Acta
-[Acta 1.docx](https://github.com/equipoMaestriaUniandes/MISW4203-202215-Movil-Grupo29/files/9795977/Acta.1.docx)
 
 
 
