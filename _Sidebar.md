@@ -1,7 +1,8 @@
 ### Inception
 * [Backlog](https://github.com/orgs/equipoMaestriaUniandes/projects/2/views/2)
 * [Diseño UX/UI](https://www.figma.com/proto/uXWuv6tKtTbVPQ2Ao3sd3D/AppVinilos?node-id=1%3A2&scaling=scale-down&page-id=0%3A1&starting-point-node-id=1%3A2)
-* [Reunion semana 1](https://github.com/equipoMaestriaUniandes/MISW4203-202215-Movil-Grupo29/files/9795977/Acta.1.docx)
+* [Reunión semana 1](https://github.com/equipoMaestriaUniandes/MISW4203-202215-Movil-Grupo29/files/9795977/Acta.1.docx)
+* [Reunión semana 2](https://github.com/equipoMaestriaUniandes/MISW4203-202215-Movil-Grupo29/files/9847879/Acta.2.docx)
 * [Retrospectiva]()
 -----------
 ### Sprint 1 
