@@ -12,5 +12,7 @@ Se realiza la votación para cada una de las historias de usuario tomando como p
 
 ![image](https://user-images.githubusercontent.com/98669550/197430179-c17f3a91-28fe-44d1-9402-cae5064e8447.png)
 
+Una vez determinado los puntos de la hisotria base se calcularon los puntos para las demas historias tomando en cuentas las tareas necesarias para la realización de cada una.
+
 
 
