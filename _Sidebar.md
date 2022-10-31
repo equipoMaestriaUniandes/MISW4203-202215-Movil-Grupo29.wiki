@@ -5,7 +5,7 @@
 * [Reunión semana 1](https://github.com/equipoMaestriaUniandes/MISW4203-202215-Movil-Grupo29/files/9795977/Acta.1.docx)
 * [Reunión semana 2](https://github.com/equipoMaestriaUniandes/MISW4203-202215-Movil-Grupo29/files/9847879/Acta.2.docx)
 
-* [Retrospectiva]()
+* [Retrospectiva](https://miro.com/welcomeonboard/ZGE5U2lKMVFtUWljazBIeWtrUVhmY01JSmdOdkk1TjJLZ2g5QndtR21jQ3UzYTBuWXdDMUxBTERpTTkwODZxSnwzNDU4NzY0NTMxNDY1NjU1Njg4fDI=?share_link_id=579093852996)
 -----------
 ### Sprint 1 
 
