@@ -4,6 +4,8 @@
 * [Puntos de historia de usuario](https://github.com/equipoMaestriaUniandes/MISW4203-202215-Movil-Grupo29/wiki/Puntos-de-historia-de-usuario)
 * [Reunión semana 1](https://github.com/equipoMaestriaUniandes/MISW4203-202215-Movil-Grupo29/files/9795977/Acta.1.docx)
 * [Reunión semana 2](https://github.com/equipoMaestriaUniandes/MISW4203-202215-Movil-Grupo29/files/9847879/Acta.2.docx)
+* [Reunión semana 3](https://github.com/equipoMaestriaUniandes/MISW4203-202215-Movil-Grupo29/files/9897541/Acta.3.docx)
+
 * [Retrospectiva]()
 -----------
 ### Sprint 1 
