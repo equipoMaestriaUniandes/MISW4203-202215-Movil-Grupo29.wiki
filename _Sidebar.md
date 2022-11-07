@@ -10,6 +10,8 @@
 ### Sprint 1 
 
 * [Reunión semana 3](https://github.com/equipoMaestriaUniandes/MISW4203-202215-Movil-Grupo29/files/9897541/Acta.3.docx)
+* [Estratefia de pruebas]((https://github.com/equipoMaestriaUniandes/MISW4203-202215-Movil-Grupo29/files/9948092/Estrategia.de.pruebas.pdf)
+
 -----------
 ### Sprint 2
 -----------
