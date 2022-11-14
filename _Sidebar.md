@@ -17,6 +17,9 @@
 
 -----------
 ### Sprint 2
+
+* [Reunión semana 5](https://github.com/equipoMaestriaUniandes/MISW4203-202215-Movil-Grupo29/files/10000411/Acta.5.docx)
+
 -----------
 ### Sprint 3
 -----------
