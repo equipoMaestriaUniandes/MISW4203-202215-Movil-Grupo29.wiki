@@ -20,7 +20,7 @@
 
 * [Reunión semana 5](https://github.com/equipoMaestriaUniandes/MISW4203-202215-Movil-Grupo29/files/10000411/Acta.5.docx)
 * [Reunión semana 6](https://github.com/equipoMaestriaUniandes/MISW4203-202215-Movil-Grupo29/files/10054247/Acta.6.docx)
-* [Documento de arquitectura](https://github.com/equipoMaestriaUniandes/MISW4203-202215-Movil-Grupo29/files/9948185/Arquitectura.pdf)
+* [Documento de arquitectura](https://github.com/equipoMaestriaUniandes/MISW4203-202215-Movil-Grupo29/files/10054428/Arquitectura.pdf)
 * [Estrategia de pruebas](https://github.com/equipoMaestriaUniandes/MISW4203-202215-Movil-Grupo29/files/10054225/Estrategia.de.pruebas.pdf)
 * [Apk](https://uniandes-my.sharepoint.com/:u:/g/personal/mf_garciam1_uniandes_edu_co/EUc3TNgA1WhPok5VkzcLQc4BWj02P3Qf3bITn3B8cpxgxA?e=fDwMgU)
 
