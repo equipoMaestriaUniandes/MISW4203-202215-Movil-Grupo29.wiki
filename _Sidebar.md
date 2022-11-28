@@ -28,4 +28,5 @@
 -----------
 ### Sprint 3
 -----------
+* [Reunión semana 7](https://github.com/equipoMaestriaUniandes/MISW4203-202215-Movil-Grupo29/files/10100963/Acta.7.docx)
 
