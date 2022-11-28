@@ -4,7 +4,6 @@
 * [Puntos de historia de usuario](https://github.com/equipoMaestriaUniandes/MISW4203-202215-Movil-Grupo29/wiki/Puntos-de-historia-de-usuario)
 * [Reunión semana 1](https://github.com/equipoMaestriaUniandes/MISW4203-202215-Movil-Grupo29/files/9795977/Acta.1.docx)
 * [Reunión semana 2](https://github.com/equipoMaestriaUniandes/MISW4203-202215-Movil-Grupo29/files/9847879/Acta.2.docx)
-
 * [Retrospectiva](https://miro.com/welcomeonboard/ZGE5U2lKMVFtUWljazBIeWtrUVhmY01JSmdOdkk1TjJLZ2g5QndtR21jQ3UzYTBuWXdDMUxBTERpTTkwODZxSnwzNDU4NzY0NTMxNDY1NjU1Njg4fDI=?share_link_id=579093852996)
 -----------
 ### Sprint 1 
@@ -14,7 +13,7 @@
 * [Estrategia de pruebas](https://github.com/equipoMaestriaUniandes/MISW4203-202215-Movil-Grupo29/files/9948092/Estrategia.de.pruebas.pdf)
 * [Documento de arquitectura](https://github.com/equipoMaestriaUniandes/MISW4203-202215-Movil-Grupo29/files/9948185/Arquitectura.pdf)
 * [Apk](https://uniandes-my.sharepoint.com/:u:/g/personal/c_rojase_uniandes_edu_co/EYevnz8qwFxIvAQ7d-IM55AByB_ACbviWdq_fdZyK4GYQA?e=VE6FOL)
-* [Restrospectiva] (https://miro.com/welcomeonboard/VWFuTFJLc2xkdjlxNTFwbWY5ZUtDN2ZTSjZORXJCTmRjSVBLQVBQMFNMRGtrTlJsUFk4azNONUZQb0VrUGVqOHwzNDU4NzY0NTMxNDY1NjU1Njg4fDI=?share_link_id=571082316733)
+* [Restrospectiva](https://miro.com/welcomeonboard/VWFuTFJLc2xkdjlxNTFwbWY5ZUtDN2ZTSjZORXJCTmRjSVBLQVBQMFNMRGtrTlJsUFk4azNONUZQb0VrUGVqOHwzNDU4NzY0NTMxNDY1NjU1Njg4fDI=?share_link_id=571082316733)
 
 -----------
 ### Sprint 2
