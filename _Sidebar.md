@@ -14,6 +14,7 @@
 * [Estrategia de pruebas](https://github.com/equipoMaestriaUniandes/MISW4203-202215-Movil-Grupo29/files/9948092/Estrategia.de.pruebas.pdf)
 * [Documento de arquitectura](https://github.com/equipoMaestriaUniandes/MISW4203-202215-Movil-Grupo29/files/9948185/Arquitectura.pdf)
 * [Apk](https://uniandes-my.sharepoint.com/:u:/g/personal/c_rojase_uniandes_edu_co/EYevnz8qwFxIvAQ7d-IM55AByB_ACbviWdq_fdZyK4GYQA?e=VE6FOL)
+* [Restrospectiva] (https://miro.com/welcomeonboard/VWFuTFJLc2xkdjlxNTFwbWY5ZUtDN2ZTSjZORXJCTmRjSVBLQVBQMFNMRGtrTlJsUFk4azNONUZQb0VrUGVqOHwzNDU4NzY0NTMxNDY1NjU1Njg4fDI=?share_link_id=571082316733)
 
 -----------
 ### Sprint 2
@@ -24,6 +25,7 @@
 * [Estrategia de pruebas](https://github.com/equipoMaestriaUniandes/MISW4203-202215-Movil-Grupo29/files/10054225/Estrategia.de.pruebas.pdf)
 * [Performance](https://github.com/equipoMaestriaUniandes/MISW4203-202215-Movil-Grupo29/files/10054908/Performance.pdf)
 * [Apk](https://uniandes-my.sharepoint.com/:u:/g/personal/mf_garciam1_uniandes_edu_co/EUc3TNgA1WhPok5VkzcLQc4BWj02P3Qf3bITn3B8cpxgxA?e=fDwMgU)
+* [Restrospectiva](https://miro.com/welcomeonboard/djVjMmZTMHNqMGppUjlmUlRJR0xqdnAwUnUyY3pnYVBJbDQwZnhMU1BlUFlPM3psMFcwTkI0bEtLZ0RoUmJBaHwzNDU4NzY0NTMxNDY1NjU1Njg4fDI=?share_link_id=774185119195)
 
 -----------
 ### Sprint 3
