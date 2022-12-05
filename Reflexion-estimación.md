@@ -1,5 +1,9 @@
 El equipo continuo con el proceso de Scrum correspondiente al sprint 3. 
-De acuerdo a la retrospectiva del sprint pasado, el equipo estuvo de acuerdo en que ha mejorado su capacidad de implementación de las HU, por lo tanto la velocidad del equipo ha mejorado y por ende la estimación. Se evidenció que se realizaron HU con un puntaje menor a 5 y fue suficiente para alcanzar las metas propuestas en el sprint
+De acuerdo a la retrospectiva del sprint pasado, el equipo estuvo de acuerdo en que ha mejorado su capacidad de implementación de las HU, por lo tanto la velocidad del equipo ha mejorado y por ende la estimación. Se evidenció que se realizaron HU con un puntaje menor a 5 y fue suficiente para alcanzar las metas propuestas en el sprint.
+
+![image](https://user-images.githubusercontent.com/99517148/205564877-3a08807d-efd6-41ce-bd3d-a01b61ee78a4.png)
+
+
 Después de Refinar las HU se realizó la planeación del sprint; para el cálculo de los puntos de historia de usuario se utilizó la técnica del planning poker cards de la siguiente forma:
 
 Madiante el siguiente [enlace](https://planningpokeronline.com/) se realizó de forma grupal la decisión para cálculos de PHU para el proyecto.
