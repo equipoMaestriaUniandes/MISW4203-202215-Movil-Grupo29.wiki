@@ -32,3 +32,4 @@
 * [Reunión semana 7](https://github.com/equipoMaestriaUniandes/MISW4203-202215-Movil-Grupo29/files/10100963/Acta.7.docx)
 * [Reunión semana 8](https://github.com/equipoMaestriaUniandes/MISW4203-202215-Movil-Grupo29/files/10150588/Acta.8.docx)
 * [APK](https://uniandes-my.sharepoint.com/:u:/g/personal/mf_garciam1_uniandes_edu_co/EUVvqjIelPdDlFv804FCyVMBS0raDke8EEBmWBMcuwL-ag?e=NBRXhA)
+* [Documento de arquitectura](https://github.com/equipoMaestriaUniandes/MISW4203-202215-Movil-Grupo29/files/10150856/Arquitectura.pdf)
