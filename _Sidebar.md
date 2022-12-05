@@ -36,7 +36,7 @@
 * [Estrategia de pruebas](https://github.com/equipoMaestriaUniandes/MISW4203-202215-Movil-Grupo29/files/10150963/Estrategia.de.pruebas.pdf)
 * [Reflexión de estimación](https://github.com/equipoMaestriaUniandes/MISW4203-202215-Movil-Grupo29/wiki/Reflexion-estimación)
 * [Gráfica de velocidad](https://github.com/equipoMaestriaUniandes/MISW4203-202215-Movil-Grupo29/wiki/Grafica-de-velocidad)
-* [Microoptimizaciones y Buenas Prácticas](https://github.com/equipoMaestriaUniandes/MISW4203-202215-Movil-Grupo29/wiki/Microoptimizaciones-Y-Buenas-Practicas)
+* [Microoptimizaciones y Buenas Prácticas](https://github.com/equipoMaestriaUniandes/MISW4203-202215-Movil-Grupo29/wiki/Microoptimizaciones-y-Buenas-Practicas)
 * [Análisis de accesibilidad](https://github.com/equipoMaestriaUniandes/MISW4203-202215-Movil-Grupo29/wiki/An%C3%A1lisis-de-Accesibilidad)
 * [Performance](https://github.com/equipoMaestriaUniandes/MISW4203-202215-Movil-Grupo29/files/10151427/PerformanceS3.pdf)
 
