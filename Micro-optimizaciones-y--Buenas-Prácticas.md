@@ -17,5 +17,9 @@ También se evidencia el uso de buenas prácticas para mejoras el desempeño tal
 
 ![image](https://user-images.githubusercontent.com/99517148/205568449-9eb76eaf-8b52-4372-8138-221c1c90a84d.png)
 
+Por último se realizaron prácticas de accesibilidad para la creación de álbumes y canciones
+
+![image](https://user-images.githubusercontent.com/99517148/205588457-b6877883-2412-43f8-bf34-d98a374326e0.png)
+
 
 
